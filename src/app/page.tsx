@@ -2,7 +2,7 @@ import { SiteHeader } from "@/components/site-header";
 import { InputPanel } from "@/components/home/input-panel";
 import { ExampleGallery } from "@/components/home/example-gallery";
 import { Workspace } from "@/components/home/workspace";
-import { Sparkles, ShieldCheck, Layers, Brain, Network, Github } from "lucide-react";
+import { Sparkles, ShieldCheck, Layers, Wand2, Network, Github } from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -24,10 +24,10 @@ export default function HomePage() {
             <span className="text-gradient">visual intuition</span>.
           </h1>
           <p className="max-w-2xl text-base md:text-lg text-muted-foreground leading-relaxed">
-            Paste a Hugging Face model, a Mermaid diagram, a JSON graph, a Graphviz file,
+            Paste a JSON graph, a Mermaid diagram, a Graphviz file, Cytoscape elements,
             a <code className="text-foreground rounded bg-muted px-1.5 py-0.5 text-sm font-mono">requirements.txt</code>,
-            or upload anything — GraphForge renders it as a zoomable, pannable React Flow graph
-            with adjustable detail.
+            or even a Hugging Face model id — GraphForge renders it as a zoomable, pannable
+            React Flow graph with adjustable detail.
           </p>
           <div className="w-full max-w-3xl mt-4">
             <InputPanel />
@@ -43,7 +43,7 @@ export default function HomePage() {
               <Network className="h-3.5 w-3.5 text-cyan-500" /> Side-by-side compare
             </span>
             <span className="inline-flex items-center gap-1">
-              <Brain className="h-3.5 w-3.5 text-fuchsia-500" /> Special-cased Llama, Gemma, Qwen, CLIP, ViT
+              <Wand2 className="h-3.5 w-3.5 text-fuchsia-500" /> 7 formats, auto-detected
             </span>
           </div>
         </section>
@@ -74,13 +74,13 @@ export default function HomePage() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { name: "Hugging Face", desc: "config.json → architecture (no weights, no remote code)" },
               { name: "JSON Graph", desc: "{ nodes, edges } with badges, kinds and metadata" },
               { name: "Mermaid", desc: "flowchart TD/LR with shapes & edge labels" },
               { name: "Graphviz DOT", desc: "digraph & graph syntax (subset)" },
               { name: "Cytoscape", desc: "elements format (nodes & edges)" },
               { name: "GraphML", desc: "Standard XML graph format" },
               { name: "Code", desc: "Python imports, package.json, requirements.txt" },
+              { name: "Hugging Face", desc: "config.json → architecture (no weights, no remote code)" },
               { name: "GitHub", desc: "Pull any of the above directly from a GitHub URL" },
               { name: "Bring your own", desc: "Implement the ParserAdapter interface" },
             ].map((p) => (

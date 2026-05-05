@@ -99,22 +99,6 @@ const DOT_EXAMPLE = `digraph G {
 
 export const EXAMPLES: Example[] = [
   {
-    id: "llama-3.2-1b",
-    name: "Llama 3.2 1B",
-    description: "Meta's small Llama 3.2 architecture, fully expanded with GQA, RMSNorm and SwiGLU.",
-    format: "huggingface",
-    input: "meta-llama/Llama-3.2-1B",
-    tag: "model",
-  },
-  {
-    id: "qwen2.5-0.5b",
-    name: "Qwen 2.5 0.5B",
-    description: "Tiny Qwen decoder model.",
-    format: "huggingface",
-    input: "Qwen/Qwen2.5-0.5B",
-    tag: "model",
-  },
-  {
     id: "agent-workflow",
     name: "Agent Workflow",
     description: "A planner-tool-critic style agent loop in Mermaid.",
@@ -131,6 +115,14 @@ export const EXAMPLES: Example[] = [
     tag: "knowledge",
   },
   {
+    id: "microservices-dot",
+    name: "Microservices (DOT)",
+    description: "A typical web app service graph in Graphviz.",
+    format: "dot",
+    input: DOT_EXAMPLE,
+    tag: "infra",
+  },
+  {
     id: "kubernetes",
     name: "Kubernetes Cluster",
     description: "Control plane & nodes high-level diagram.",
@@ -139,11 +131,19 @@ export const EXAMPLES: Example[] = [
     tag: "infra",
   },
   {
-    id: "microservices-dot",
-    name: "Microservices (DOT)",
-    description: "A typical web app service graph in Graphviz.",
-    format: "dot",
-    input: DOT_EXAMPLE,
-    tag: "infra",
+    id: "llama-3.2-1b",
+    name: "Llama 3.2 1B",
+    description: "Meta's small Llama 3.2 architecture, fully expanded with GQA, RMSNorm and SwiGLU.",
+    format: "huggingface",
+    input: "meta-llama/Llama-3.2-1B",
+    tag: "model",
+  },
+  {
+    id: "qwen2.5-0.5b",
+    name: "Qwen 2.5 0.5B",
+    description: "Tiny Qwen decoder model.",
+    format: "huggingface",
+    input: "Qwen/Qwen2.5-0.5B",
+    tag: "model",
   },
 ];

@@ -83,11 +83,8 @@ export function InputPanel({ className }: { className?: string }) {
         className
       )}
     >
-      <Tabs defaultValue="hf" className="w-full">
+      <Tabs defaultValue="paste" className="w-full">
         <TabsList className="w-full justify-start rounded-xl bg-transparent p-1">
-          <TabsTrigger value="hf" className="gap-1.5">
-            <Brain className="h-3.5 w-3.5" /> Hugging Face
-          </TabsTrigger>
           <TabsTrigger value="paste" className="gap-1.5">
             <ClipboardPaste className="h-3.5 w-3.5" /> Paste
           </TabsTrigger>
@@ -96,6 +93,9 @@ export function InputPanel({ className }: { className?: string }) {
           </TabsTrigger>
           <TabsTrigger value="github" className="gap-1.5">
             <Github className="h-3.5 w-3.5" /> GitHub
+          </TabsTrigger>
+          <TabsTrigger value="hf" className="gap-1.5">
+            <Brain className="h-3.5 w-3.5" /> Hugging Face
           </TabsTrigger>
         </TabsList>
 
